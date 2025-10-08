@@ -147,9 +147,3 @@ B.Tech CSE, IIIT Guwahati (2026)
 * NIH ChestX‑ray14 Dataset: [https://nihcc.app.box.com/v/ChestXray-NIHCC](https://nihcc.app.box.com/v/ChestXray-NIHCC)
 * CheXpert Dataset: [https://stanfordmlgroup.github.io/competitions/chexpert/](https://stanfordmlgroup.github.io/competitions/chexpert/)
 * Grad‑CAM Paper: Selvaraju et al. (2017), *Grad‑CAM: Visual Explanations from Deep Networks via Gradient‑based Localization*
-
----
-
-## 🏁 License
-
-MIT License — free to use and modify with attribution.
